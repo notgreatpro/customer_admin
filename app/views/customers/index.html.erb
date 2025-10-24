@@ -1,0 +1,13 @@
+<section class="customers-page container">
+  <h1 class="customers-page__title">All Customers</h1>
+
+  <nav class="customers-page__nav">
+    <%= link_to "All Customers", root_path, class: "button is-light" %>
+    <%= link_to "Alphabetized", alphabetized_customers_path, class: "button is-light" %>
+    <%= link_to "Missing Emails", missing_email_customers_path, class: "button is-light" %>
+  </nav>
+
+  <div class="customers-grid">
+    <%= render partial: 'customer', collection: @customers, as: :customer %>
+  </div>
+</section>
